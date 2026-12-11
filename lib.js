@@ -32,7 +32,13 @@
     if (id === 'cyclic') {
       return { ok: true, answer: 180 - known, rule: t.name, why: '180 − ' + known + ' = ' + (180 - known) };
     }
-    if (id === 'centre') return { ok: true, answer: 2 * known, rule: t.name, why: '2 × ' + known + ' = ' + (2 * known) };
+    if (id === 'centre') {
+      // The theorem as taught gives the non-reflex angle at the centre. An inscribed angle of 90 or
+      // more would need a reflex angle at the centre (240 for 120), which this tool used to print as
+      // if it were an ordinary angle. Refuse it and say why instead.
+      if (2 * known >= 180) return { ok: false, reason: 'An angle at the centre of 180 degrees or more is a reflex angle; the angle at the circumference must be below 90 degrees for this theorem. Use the reflex case: 360 − 2 × ' + known + '.' };
+      return { ok: true, answer: 2 * known, rule: t.name, why: '2 × ' + known + ' = ' + (2 * known) };
+    }
     if (id === 'inscribed') return { ok: true, answer: known / 2, rule: t.name, why: known + ' ÷ 2 = ' + (known / 2) };
     return { ok: true, answer: known, rule: t.name, why: 'the two angles are equal, so it is also ' + known };
   }
