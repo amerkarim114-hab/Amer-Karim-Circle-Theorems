@@ -1,0 +1,168 @@
+[
+  {
+    "name": "centre 38",
+    "input": "centre 38",
+    "expected": [
+      76
+    ]
+  },
+  {
+    "name": "centre 120",
+    "input": "centre 120",
+    "expected": [
+      240
+    ]
+  },
+  {
+    "name": "centre 90",
+    "input": "centre 90",
+    "expected": [
+      180
+    ]
+  },
+  {
+    "name": "centre 0",
+    "input": "centre 0",
+    "expected": "INVALID_INPUT"
+  },
+  {
+    "name": "centre 180",
+    "input": "centre 180",
+    "expected": "INVALID_INPUT"
+  },
+  {
+    "name": "inscribed 240",
+    "input": "inscribed 240",
+    "expected": [
+      120
+    ]
+  },
+  {
+    "name": "inscribed 180",
+    "input": "inscribed 180",
+    "expected": [
+      90
+    ]
+  },
+  {
+    "name": "inscribed 360",
+    "input": "inscribed 360",
+    "expected": "INVALID_INPUT"
+  },
+  {
+    "name": "inscribed 0",
+    "input": "inscribed 0",
+    "expected": "INVALID_INPUT"
+  },
+  {
+    "name": "semicircle",
+    "input": "semicircle",
+    "expected": [
+      90
+    ]
+  },
+  {
+    "name": "tangentRadius",
+    "input": "tangentRadius",
+    "expected": [
+      90
+    ]
+  },
+  {
+    "name": "semicircle 10",
+    "input": "semicircle 10",
+    "expected": "INVALID_INPUT"
+  },
+  {
+    "name": "tangentChord 50",
+    "input": "tangentChord 50",
+    "expected": [
+      50
+    ]
+  },
+  {
+    "name": "sameSegment 42.5",
+    "input": "sameSegment 42.5",
+    "expected": [
+      42.5
+    ]
+  },
+  {
+    "name": "cyclic 110",
+    "input": "cyclic 110",
+    "expected": [
+      70
+    ]
+  },
+  {
+    "name": "triangle 50 60",
+    "input": "triangle 50 60",
+    "expected": [
+      70
+    ]
+  },
+  {
+    "name": "triangle 70 110",
+    "input": "triangle 70 110",
+    "expected": "NO_TRIANGLE"
+  },
+  {
+    "name": "triangle 90 91",
+    "input": "triangle 90 91",
+    "expected": "NO_TRIANGLE"
+  },
+  {
+    "name": "triangle -10 20",
+    "input": "triangle -10 20",
+    "expected": "INVALID_INPUT"
+  },
+  {
+    "name": "check 110 80 70 100",
+    "input": "check 110 80 70 100",
+    "expected": [
+      360,
+      180,
+      180,
+      1,
+      70,
+      100
+    ]
+  },
+  {
+    "name": "check 80 90 110 80",
+    "input": "check 80 90 110 80",
+    "expected": [
+      360,
+      190,
+      170,
+      0,
+      100,
+      90
+    ]
+  },
+  {
+    "name": "check 0 90 90 180",
+    "input": "check 0 90 90 180",
+    "expected": "INVALID_INPUT"
+  },
+  {
+    "name": "check 90 90 90",
+    "input": "check 90 90 90",
+    "expected": "INVALID_INPUT"
+  },
+  {
+    "name": "centre NaN",
+    "input": "centre NaN",
+    "expected": "INVALID_INPUT"
+  },
+  {
+    "name": "centre 0x20",
+    "input": "centre 0x20",
+    "expected": "INVALID_INPUT"
+  },
+  {
+    "name": "missing 42",
+    "input": "missing 42",
+    "expected": "UNKNOWN_MODE"
+  }
+]
